@@ -1,0 +1,45 @@
+{
+  "name": "deskline-woocommerce-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the Deskline WooCommerce API. Runs locally over stdio or HTTP and executes calls through the Deskline API with your Deskline API key.",
+  "license": "Apache-2.0",
+  "author": "Deskline LLC <aidansowa@deskline.dev>",
+  "homepage": "https://deskline.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deskline-dev/woocommerce-node.git",
+    "directory": "packages/mcp-server"
+  },
+  "bugs": {
+    "url": "https://deskline.dev/support"
+  },
+  "keywords": [
+    "woocommerce",
+    "woocommerce",
+    "mcp",
+    "model-context-protocol",
+    "deskline",
+    "ecommerce"
+  ],
+  "main": "src/index.js",
+  "type": "commonjs",
+  "bin": {
+    "deskline-woocommerce-mcp": "src/stdio.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/stdio.js",
+    "start:http": "node src/http.js",
+    "test": "npm --prefix ../.. run build && node --test tests/server.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "deskline-woocommerce": "file:../.."
+  }
+}

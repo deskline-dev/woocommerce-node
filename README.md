@@ -31,6 +31,10 @@ writes. Sign-in is OAuth in the browser, so no API key is copied into
 the AI tool. The MCP server calls the same Deskline API, so WooCommerce
 is available to your AI tools through your connected accounts.
 
+This repository also ships a self-hosted MCP server package at
+`packages/mcp-server`, with the same tools, for running it yourself
+with your own Deskline API key.
+
 ## Installation
 
 ```sh
